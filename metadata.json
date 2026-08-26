@@ -1,0 +1,6 @@
+{
+  "name": "Images",
+  "description": "Personal secure image vault and gallery with customizable locked folders, custom icon covers, recycle bin, search, grid resizing, and data backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
